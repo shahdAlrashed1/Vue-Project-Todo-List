@@ -129,12 +129,16 @@ task items
 .taskItems li {
   display: flex;
   justify-content: space-between;
-  margin: 0 0 20px;
+  margin: 22px 0;
 }
 
 .taskItems button {
   background: none;
   border: none;
+}
+
+.taskItems button .fa-circle{
+  margin-right: 15px;
 }
 
 .taskItems button:hover {
